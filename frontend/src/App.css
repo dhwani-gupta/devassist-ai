@@ -1,0 +1,144 @@
+.app-container {
+  display: flex;
+  height: 100vh;
+  background: #171a23;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+
+.sidebar {
+  width: 240px;
+  padding: 24px;
+  background: #191e29;
+  border-right: 1px solid #303543;
+}
+
+.sidebar h2 {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.sidebar button {
+  width: 100%;
+  padding: 12px;
+  background: #343047;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 35px;
+}
+
+.sidebar nav p {
+  color: #9298a8;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.sidebar nav a {
+  color: #d1d5db;
+  text-decoration: none;
+}
+
+/* Main chat area */
+
+.chat-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-header {
+  padding: 20px 30px;
+  border-bottom: 1px solid #303543;
+}
+
+.chat-header h3 {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.chat-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.welcome-message {
+  text-align: center;
+}
+
+.welcome-message p {
+  color: #9298a8;
+}
+
+/* Chat input */
+
+.chat-input-container {
+  display: flex;
+  gap: 12px;
+  padding: 20px 30px;
+}
+
+.chat-input-container textarea {
+  flex: 1;
+  padding: 15px;
+  border: 1px solid #414757;
+  border-radius: 12px;
+  background: #252b38;
+  color: white;
+  resize: none;
+}
+
+.chat-input-container button {
+  width: 45px;
+  border: none;
+  border-radius: 10px;
+  background: #8b5cf6;
+  color: white;
+  cursor: pointer;
+}
+
+.message-list {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 30px;
+}
+
+.message {
+  max-width: 75%;
+  padding: 14px 18px;
+  border-radius: 14px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.message.user {
+  align-self: flex-end;
+  background: #343047;
+  color: white;
+}
+
+.message.assistant {
+  align-self: flex-start;
+  background: #252b38;
+  color: white;
+}
+
+.chat-content {
+  overflow-y: auto;
+}
